@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hallo, ich bin Clara 👋
 
-<!--
-**clara-d-96/clara-d-96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soziologin (M. A., TU Berlin) mit Schwerpunkt auf **empirischer Sozialforschung** und **Datenanalyse**. Mich interessiert vor allem, was sich aus prozessgenerierten Daten lernen lässt, besonders im Kontext der **Digitalisierung im Gesundheitswesen**.
 
-Here are some ideas to get you started:
+### Was ich mache
+- Konzeption, Programmierung und Auswertung standardisierter Befragungen
+- Datenaufbereitung, Datenmanagement und Dokumentation
+- Statistische Analysen (z. B. Regressionsanalysen) und Aufbereitung von Ergebnissen
+- Qualitative Inhaltsanalyse
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Werkzeuge
+`R` · `Python` · `SQL` · `SPSS` · `Stata` · `MAXQDA` · `Grafana` · `LaTeX`
+
+### Kontakt
+📍 Berlin
